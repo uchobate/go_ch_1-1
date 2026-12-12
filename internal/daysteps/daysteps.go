@@ -43,6 +43,10 @@ func (ds *DaySteps) Parse(datastring string) (err error) {
 	if err != nil {
 		return err
 	}
+	// Ghjdthztv xnj lkbntkmyjcnm ,jkmit 0
+	if duration <= 0 {
+		return errors.New("продолжительность должна быть больше нуля")
+	}
 	// Сохраняем длительность в поле структуры
 	ds.Duration = duration
 	// Если ошибок нет - возвращаем nil

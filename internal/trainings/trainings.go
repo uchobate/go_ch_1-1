@@ -50,6 +50,10 @@ func (t *Training) Parse(datastring string) (err error) {
 	if err != nil {
 		return err
 	}
+	//Проверяем продолжительность должна быть больше 0
+	if duration <= 0 {
+		return errors.New("продолжительность должна быть больше нуля")
+	}
 	// Сохраняем полученную длительность в поле структуры.
 	t.Duration = duration
 	return nil
